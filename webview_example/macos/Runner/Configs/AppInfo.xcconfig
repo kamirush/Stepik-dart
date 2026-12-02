@@ -1,0 +1,5 @@
+PRODUCT_NAME = webview_example
+
+PRODUCT_BUNDLE_IDENTIFIER = com.example.webviewExample
+
+PRODUCT_COPYRIGHT = Copyright © 2022 com.example. All rights reserved.
